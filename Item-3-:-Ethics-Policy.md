@@ -1,4 +1,5 @@
 Core Items:
+
 Core item 1 - Equal Employment Opportunities and Commitment to Diversity:
 	Words….
 
