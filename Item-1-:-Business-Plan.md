@@ -8,10 +8,18 @@ B. **Long Term Vision Statement**
 3. What is the purpose, values, and mission? The purpose of this application is to make it easier for beauty professionals, and large beauty establishments to have immediate communication with their clients, all the while have the help to maintain a certain level of organization with-in one's' own company, so that the front desk can focus on interpersonal interactions, and the stylists can focus on providing great services without focusing on the pre booking/booking, and product order aspect, all the while storing information about the client's previous appointment.
 In an ever changing and evolving industry, where a fast paced world leads to people forgetting their personal needs, and stylists' need for focus in their craft becomes ever more highlighted, myHair will play a role in adding ease of organization with a simple click.
 
-C. **External opportunities that exist**
+C. **External opportunities that exist**: 
 Partnering up with salon centric, and cosmoprof(businesses that provide products for salons)?
 Partnering up with major salons? Sally Hershberger, Joseph Cozza, Dipietro Todd, nine zero one.
 Partnering up with celebrity stylists? Tracey Cunningham, Ashlee Norman, Sal Salcedo...
 Goldwell, Wella, L’Oreal (major beauty brands that salons carry?)
 
-Michael Bio: Michael Rezaee is a master stylist at Joseph Cozza Salon, and moonlights as a student at CSUEB studying computer science. With an extensive background in the beauty industry, and combining his knowledge of the beauty industries needs, along with his extensive background in UX/UI, Michael brings in ideas to implement into Aries - myHair, bridging the gap between tech and the beauty industry.
+D. **Teams:** 
+**Michael Bio:** Michael Rezaee is a master stylist at Joseph Cozza Salon, and moonlights as a student at CSUEB studying computer science. With an extensive background in the beauty industry, and combining his knowledge of the beauty industries needs, along with his extensive background in UX/UI, Michael brings in ideas to implement into Aries - myHair, bridging the gap between tech and the beauty industry.
+
+**Jimmy Zamora:** Jimmy is a hard working freshman at CSUEB getting ready to face any obstacle that he comes across. Jimmy is always on time and is committed to making sure any and all work is completed. With his hard working personality and great teamwork skills he is a great asset to our company.
+
+**Adrian Yao Bio:** Adrian Yao is a recently-transferred student currently studying at CSUEB, majoring in the field of computer science. He is an enthusiastic individual who is determined to help this team succeed through his expertise in databases and programming, and these talents ensure that the company will grow and expand further. 
+
+**Abraham Martinez Bio:** Abraham Martinez is a Junior currently studying at California State University East Bay. Abraham has 15 years of experience in the IT realm of technology. After going back and forth with his barber struggling to make cash payments and schedule appointments he has decided to focus his attention on bringing an easy to use application for all Barbers and Salons to use to help schedule appointments and take payments via online. 
+
