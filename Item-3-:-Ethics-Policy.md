@@ -14,7 +14,7 @@ No matter how big or how small all customers are included to use our software. E
 4. - Avoiding unconscious bias:
 We ensure that we do not discriminate against anyone involved in our services, whether these people are our employees or our customers. We ensure that we do not let prejudices get in the way we conduct our businesses; by training our employees in human relations, we make them aware of their own biases so that they do not conflict with our core values. 
  
-Board:
+**Board**:
 
 Sataya Nadella- CEO , Microsoft
 Bio: Satya Nadella is the CEO of Microsoft. He is responsible for Microsoft’s transition to cloud computing and developing one of the world’s largest cloud infrastructures, and he also changed how Microsoft operates by emphasizing empathy, cooperation, and continuous learning and growth.
@@ -32,5 +32,5 @@ We chose Steve because he brings a lot of experience and connections to the righ
 
 	
 
-Overall input on why we chose these people: We chose these leaders in the tech industry as well as prevalent leaders from communities which would bring up the subject of diversity. We feel as though female empowerment as well as a strong sense of community is of utmost importance, so we want to shine a light on people from communities that aren’t talked about enough.Tech has been gearing toward empowering women and offering equal opportunities, so we want to be a part of this.
+**Overall input on why we chose these people**: We chose these leaders in the tech industry as well as prevalent leaders from communities which would bring up the subject of diversity. We feel as though female empowerment as well as a strong sense of community is of utmost importance, so we want to shine a light on people from communities that aren’t talked about enough.Tech has been gearing toward empowering women and offering equal opportunities, so we want to be a part of this.
 
