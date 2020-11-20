@@ -18,6 +18,7 @@ D. **Teams:**
 1. **Michael Bio:** Michael Rezaee is a master stylist at Joseph Cozza Salon, and moonlights as a student at CSUEB studying computer science. With an extensive background in the beauty industry, and combining his knowledge of the beauty industries needs, along with his extensive background in UX/UI, Michael brings in ideas to implement into Aries - myHair, bridging the gap between tech and the beauty industry.
 
 ![](https://i.imgur.com/WzvCdNZ.jpg?1)
+
 2. **Jimmy Zamora:** Jimmy Zamora is a hard working freshman at CSUEB getting ready to face any obstacle that he comes across. Jimmy is always on time and is committed to making sure any and all work is completed. With his hard working personality and great teamwork skills he is a great asset to our company.
 
 3. **Adrian Yao Bio:** Adrian Yao is a recently-transferred student currently studying at CSUEB, majoring in the field of computer science. He is an enthusiastic individual who is determined to help this team succeed through his expertise in databases and programming, and these talents ensure that the company will grow and expand further. 
