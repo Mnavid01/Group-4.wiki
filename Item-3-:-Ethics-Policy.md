@@ -1,18 +1,18 @@
-Core Items:
+**Core Items**:
 
-Core item 1 - Equal Employment Opportunities and Commitment to Diversity: We want to create an equal employment opportunities for everyone that wants to be on our team by not discriminating against race, color, religion, national origin, sex, physical or mental disability, or age.
+1. - Equal Employment Opportunities and Commitment to Diversity: We want to create an equal employment opportunities for everyone that wants to be on our team by not discriminating against race, color, religion, national origin, sex, physical or mental disability, or age.
 
 
-Core item 2 - Respecting the privacy of customers:
-We don’t sell our customers information to outside sources to ensure that we keep personal information secure, and we also make sure that we do not use this information against our customers. 
-By following our policies and laws in collecting, accessing, using storing, sharing and disposing of personal data. We will be transparent about our practices
-provide choice to our users regarding their personal privacy settings. 
+2. - Respecting the privacy of customers:
+1. We don’t sell our customers information to outside sources to ensure that we keep personal information secure, and we also make sure that we do not use this information against our customers. 
+2. By following our policies and laws in collecting, accessing, using storing, sharing and disposing of personal data. We will be transparent about our practices
+3. provide choice to our users regarding their personal privacy settings. 
 
-Core item 3 - Inclusivity:
-No matter how big or how small all customers are included to use our software. Everyone is included. 
+3. - Inclusivity:
+1. No matter how big or how small all customers are included to use our software. Everyone is included. 
 
-Core item 4 - Avoiding unconscious bias:
-We ensure that we do not discriminate against anyone involved in our services, whether these people are our employees or our customers. We ensure that we do not let prejudices get in the way we conduct our businesses; by training our employees in human relations, we make them aware of their own biases so that they do not conflict with our core values. 
+4. - Avoiding unconscious bias:
+1. We ensure that we do not discriminate against anyone involved in our services, whether these people are our employees or our customers. We ensure that we do not let prejudices get in the way we conduct our businesses; by training our employees in human relations, we make them aware of their own biases so that they do not conflict with our core values. 
  
 Board:
 
