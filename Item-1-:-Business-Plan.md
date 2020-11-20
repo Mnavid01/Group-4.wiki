@@ -26,3 +26,4 @@ D. **Teams:**
 E. **Strategy**: 
 
 F. **Slogan**: 
+1. Connecting stylist to client, and allowing for ease of interpersonal interaction, Aries -- myHair sets a goal to bridge the gap between client, client needs, salon, and stylist, in order to bring focus to a seamless transaction, and guest experience.
