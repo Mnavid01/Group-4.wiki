@@ -1,7 +1,7 @@
 Core Items:
 
-Core item 1 - Equal Employment Opportunities and Commitment to Diversity:
-	Words….
+Core item 1 - Equal Employment Opportunities and Commitment to Diversity: We want to create an equal employment opportunities for everyone that wants to be on our team by not discriminating against race, color, religion, national origin, sex, physical or mental disability, or age.
+
 
 Core item 2 - Respecting the privacy of customers:
 We don’t sell our customers information to outside sources to ensure that we keep personal information secure, and we also make sure that we do not use this information against our customers. 
