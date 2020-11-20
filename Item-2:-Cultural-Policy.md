@@ -6,9 +6,4 @@ a. Core Values - We want to be thought of as the company that has changed everyo
 b. Motivation - “Everyone’s Included” - FAs a company we fear lost potential, and the loss of ideas that would have made a great impact. Our motivation is to squash this fear by allowing everyone to express their views, as well as their own personal values in our company, which in turn leads to innovation.
 
 
-C. Summary:
- Technology 
- Innovation 
- Make daily life easier
- Available to everyone
- Ideal to small companies
+C. Summary: Technology, Innovation, Make daily life easier, Available to everyone, Ideal to small companies
