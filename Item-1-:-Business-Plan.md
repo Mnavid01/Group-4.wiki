@@ -8,7 +8,7 @@ B. **Long Term Vision Statement**
 3. What is the purpose, values, and mission? The purpose of this application is to make it easier for beauty professionals, and large beauty establishments to have immediate communication with their clients, all the while have the help to maintain a certain level of organization with-in one's' own company, so that the front desk can focus on interpersonal interactions, and the stylists can focus on providing great services without focusing on the pre booking/booking, and product order aspect, all the while storing information about the client's previous appointment.
 In an ever changing and evolving industry, where a fast paced world leads to people forgetting their personal needs, and stylists' need for focus in their craft becomes ever more highlighted, myHair will play a role in adding ease of organization with a simple click.
 
-C. External opportunities that exist
+C. **External opportunities that exist**
 Partnering up with salon centric, and cosmoprof(businesses that provide products for salons)?
 Partnering up with major salons? Sally Hershberger, Joseph Cozza, Dipietro Todd, nine zero one.
 Partnering up with celebrity stylists? Tracey Cunningham, Ashlee Norman, Sal Salcedo...
