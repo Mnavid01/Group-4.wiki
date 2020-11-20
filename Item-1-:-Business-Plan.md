@@ -9,10 +9,10 @@ B. **Long Term Vision Statement**
 In an ever changing and evolving industry, where a fast paced world leads to people forgetting their personal needs, and stylists' need for focus in their craft becomes ever more highlighted, myHair will play a role in adding ease of organization with a simple click.
 
 C. **External opportunities that exist**: 
-Partnering up with salon centric, and cosmoprof(businesses that provide products for salons)?
-Partnering up with major salons? Sally Hershberger, Joseph Cozza, Dipietro Todd, nine zero one.
-Partnering up with celebrity stylists? Tracey Cunningham, Ashlee Norman, Sal Salcedo...
-Goldwell, Wella, L’Oreal (major beauty brands that salons carry?)
+1. Partnering up with salon centric, and cosmoprof(businesses that provide products for salons)?
+2. Partnering up with major salons? Sally Hershberger, Joseph Cozza, Dipietro Todd, nine zero one.
+3. Partnering up with celebrity stylists? Tracey Cunningham, Ashlee Norman, Sal Salcedo...
+4. Goldwell, Wella, L’Oreal (major beauty brands that salons carry?)
 
 D. **Teams:** 
 1. **Michael Bio:** Michael Rezaee is a master stylist at Joseph Cozza Salon, and moonlights as a student at CSUEB studying computer science. With an extensive background in the beauty industry, and combining his knowledge of the beauty industries needs, along with his extensive background in UX/UI, Michael brings in ideas to implement into Aries - myHair, bridging the gap between tech and the beauty industry.
