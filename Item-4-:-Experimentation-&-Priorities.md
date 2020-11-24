@@ -1,1 +1,6 @@
-Test
+A. Experimentation:
+
+
+
+B. Priorities:
+
