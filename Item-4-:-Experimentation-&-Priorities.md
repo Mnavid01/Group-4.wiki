@@ -1,6 +1,6 @@
-A. Experimentation:
+A. **Experimentation**:
 
+**Our objective**: 
 
-
-B. Priorities:
+B. **Priorities**:
 
