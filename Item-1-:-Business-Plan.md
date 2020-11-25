@@ -35,7 +35,7 @@ D. **Teams:**
 E. **Strategy**: 
 * Within the first 2 years make a program that lets clients communicate with the businesses about scheduling their appointments. 
      - Ask a sample number (200) of companies and customers about the features that they want in our new product
-     - Have 10-20 programmers and a couple of companies / salons (2-3) invest, develop, and fund for our project
+     - Have 10-20 programmers and a couple of small salons and companies (2-3) invest, develop, and fund for our project
 * After the 2nd year continue to improve the our program that will let businesses and clients know if either side of the business will be running late or on time
      - Have 3 GPS tracking developers be onboard with creating a program that will give the client and the business a estimated time of arrival so both client and business can know whether either side is going to be running on time or late
 * Half way through the 2nd year, start to improve the app further by making it remind clients about scheduling an appointment and remind them to buy items if they start to run low on a specific item (by having the program learn how frequently a person buys a specific product)
