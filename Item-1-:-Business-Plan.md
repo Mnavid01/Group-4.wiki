@@ -31,19 +31,19 @@ D. **Teams:**
 ![](https://imgur.com/EOidNhY)
 
 E. **Strategy**: 
-Within the first 2 years make a program that lets clients communicate with the businesses about scheduling their appointments. 
-Ask a sample number (200) of companies and customers about the features that they want in our new product
-Have 10-20 programmers and a couple of companies (2-3) invest, develop, and fund for our project
-After the 2nd year continue to improve the our program that will let businesses and clients know if either side of the business will be running late or on time
-* Have 3 GPS tracking developers be onboard with creating a program that will give the client and the business a estimated time of arrival so both client and business can know whether either side is going to be running on time or late
+* Within the first 2 years make a program that lets clients communicate with the businesses about scheduling their appointments. 
+1. * Ask a sample number (200) of companies and customers about the features that they want in our new product
+1. * Have 10-20 programmers and a couple of companies (2-3) invest, develop, and fund for our project
+
+* After the 2nd year continue to improve the our program that will let businesses and clients know if either side of the business will be running late or on time
+1. Have 3 GPS tracking developers be onboard with creating a program that will give the client and the business a estimated time of arrival so both client and business can know whether either side is going to be running on time or late
+
 * Half way through the 2nd year, start to improve the app further by making it remind clients about scheduling an appointment and remind them to buy items if they start to run low on a specific item (by having the program learn how frequently a person buys a specific product)
-* Have some programmers (around 5) create a algorithm that will let the the app notify the clients of products they might be running out of based on previous purchases
+1. Have some programmers (around 5) create a algorithm that will let the the app notify the clients of products they might be running out of based on previous purchases
+
 * Some time during the third year implement a program, which lets clients pay directly through the app without needing to pay in person (With a slight transaction fee)
-* Work with developers to create a payment service inside the app. 
-* Sales and Accounting team to create relationships with Visa, Mastercard, American Express, and Discover so we can accept payment using these services. 
-
-
-
+1. Work with developers to create a payment service inside the app. 
+1. Sales and Accounting team to create relationships with Visa, Mastercard, American Express, and Discover so we can accept payment using these services. 
 
 F. **Slogan**: 
 1. Connecting stylist to client, and allowing for ease of interpersonal interaction, Aries -- myHair sets a goal to bridge the gap between client, client needs, salon, and stylist, in order to bring focus to a seamless transaction, and guest experience.
