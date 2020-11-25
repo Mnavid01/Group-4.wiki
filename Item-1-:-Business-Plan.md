@@ -21,6 +21,8 @@ D. **Teams:**
 
 2. **Jimmy Zamora:** Jimmy Zamora is a hard working freshman at CSUEB getting ready to face any obstacle that he comes across. Jimmy is always on time and is committed to making sure any and all work is completed. With his hard working personality and great teamwork skills he is a great asset to our company.
 
+![](https://imgur.com/a/RIxXKNc)
+
 3. **Adrian Yao Bio:** Adrian Yao is a recently-transferred student currently studying at CSUEB, majoring in the field of computer science. He is an enthusiastic individual who is determined to help this team succeed through his expertise in databases and programming, and these talents ensure that the company will grow and expand further. 
 
 ![](https://i.imgur.com/EOidNhYm.jpg?1)
