@@ -40,6 +40,7 @@ E. **Strategy**:
      - Have 3 GPS tracking developers be onboard with creating a program that will give the client and the business a estimated time of arrival so both client and business can know whether either side is going to be running on time or late
 * Half way through the 2nd year, start to improve the app further by making it remind clients about scheduling an appointment and remind them to buy items if they start to run low on a specific item (by having the program learn how frequently a person buys a specific product)
      - Have some programmers (around 5) create a algorithm that will let the the app notify the clients of products they might be running out of based on previous purchases
+     - have 5 clients or participants on board 
 * Some time during the third year implement a program, which lets clients pay directly through the app without needing to pay in person (With a slight transaction fee)
      - Work with developers to create a payment service inside the app. 
      - Sales and Accounting team to create relationships with Visa, Mastercard, American Express, and Discover so we can accept payment using these services. 
