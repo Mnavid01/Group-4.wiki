@@ -6,4 +6,4 @@ B. **Motivation** - “Everyone’s Included” - FAs a company we fear lost pot
 
 
 
-C. **Summary** - Technology, Innovation, Make daily life easier, Available to everyone, Ideal to small companies
+C. **Summary** - Innovation, Make daily life easier, Available to everyone, Ideal to small companies
