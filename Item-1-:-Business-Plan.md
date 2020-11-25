@@ -15,6 +15,7 @@ C. **External opportunities that exist**:
 4. Goldwell, Wella, L’Oreal (major beauty brands that salons carry?)
 
 D. **Teams:** 
+
 ![](https://media-exp1.licdn.com/dms/image/C5603AQGWeHzzyXMUjg/profile-displayphoto-shrink_400_400/0/1587058324138?e=1611792000&v=beta&t=_cphVeEGTTj3E_lh-V0HpHzW1H7kMdkLCwlTSkBzHEA)
 1. **Michael Bio:** Michael Rezaee is a master stylist at Joseph Cozza Salon, and moonlights as a student at CSUEB studying computer science. With an extensive background in the beauty industry, and combining his knowledge of the beauty industries needs, along with his extensive background in UX/UI, Michael brings in ideas to implement into Aries - myHair, bridging the gap between tech and the beauty industry.
 
