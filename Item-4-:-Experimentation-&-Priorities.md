@@ -6,7 +6,7 @@ A. **Experimentation**:
 
 **Experiment 1**: To further test if the prototype works, we need to have a salon try our product to see if it works well with its business model. For our first experiment, we are testing to see if the GPS tracking is reliable and displays accurate information about the client's location.
 
-**Experiment 2**: The same as above except, we are checking to see if schedules are correctly stored for each client and if inventory is accurately tracked.
+**Experiment 2**: Test the prototypes ability to accurately create a highly functional connection from client -> Salon -> distributor, and allowing for transactions that are seem-less by seeing if distributors can be contacted by the salon for products, and if clients can book their appointments.
 
 B. **Priorities**: 
 
