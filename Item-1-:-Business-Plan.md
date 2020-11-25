@@ -23,6 +23,8 @@ D. **Teams:**
 
 3. **Adrian Yao Bio:** Adrian Yao is a recently-transferred student currently studying at CSUEB, majoring in the field of computer science. He is an enthusiastic individual who is determined to help this team succeed through his expertise in databases and programming, and these talents ensure that the company will grow and expand further. 
 
+![](https://imgur.com/EOidNhY)
+
 4. **Abraham Martinez Bio:** Abraham Martinez is a Junior currently studying at California State University East Bay. Abraham has 15 years of experience in the IT realm of technology. After going back and forth with his barber struggling to make cash payments and schedule appointments he has decided to focus his attention on bringing an easy to use application for all Barbers and Salons to use to help schedule appointments and take payments via online.
 ![](https://imgur.com/EOidNhY)
 
