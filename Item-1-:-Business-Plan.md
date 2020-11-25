@@ -31,6 +31,10 @@ D. **Teams:**
 ![](https://imgur.com/EOidNhY)
 
 E. **Strategy**: 
+OKR1: Goal is to create calendar integration so the Barber or HairStylist clients can conveniently schedule their appointments via the myHair app without need to call into the place of business. 
+OKR2: Goal is for the customer to be able to pay for the services provided in the app without needing to pay with cash. 
+OKR3: Goal is to generate revenue by making the app free with Ads and giving the business owner the opportunity to purchase the app to remove ad's and add features like more storage for their customers database. 
+OKR4: Goal is to generate money by charging a fee for transactions via the app. 
 
 
 
