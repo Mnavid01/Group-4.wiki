@@ -14,6 +14,7 @@ We must test whether or not the prototype can:
 * Can accurately store and retrieve correct information from customers, salon owners, and employees
 * Can contact the consumer and/or manufacturer on a timely basis and even store their information upon signup
 * Tracking API works properly
+
 If the prototype has serious problems where the page doesn’t load and certain features aren’t working properly (such as contact information not being able to be saved and displaying incorrect information), this could tarnish the reputation of our prototype, causing companies and businesses to be less likely to invest in our product.
 
 
