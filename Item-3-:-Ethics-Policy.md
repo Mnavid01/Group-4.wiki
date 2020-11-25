@@ -1,36 +1,30 @@
 **Core Items**:
 
-1. - Equal Employment Opportunities and Commitment to Diversity: We want to create an equal employment opportunities for everyone that wants to be on our team by not discriminating against race, color, religion, national origin, sex, physical or mental disability, or age.
+1. Equal Employment Opportunities and Commitment to Diversity: We want to create an equal employment opportunities for everyone that wants to be on our team by not discriminating against race, color, religion, national origin, sex, physical or mental disability, or age.
 
 
-2. - Respecting the privacy of customers:
+2. Respecting the privacy of customers:
 We don’t sell our customers information to outside sources to ensure that we keep personal information secure, and we also make sure that we do not use this information against our customers. 
 By following our policies and laws in collecting, accessing, using storing, sharing and disposing of personal data. We will be transparent about our practices
 provide choice to our users regarding their personal privacy settings. 
 
-3. - Inclusivity:
+3. Inclusivity:
 No matter how big or how small all customers are included to use our software. Everyone is included. 
 
-4. - Avoiding unconscious bias:
+4. Avoiding unconscious bias:
 We ensure that we do not discriminate against anyone involved in our services, whether these people are our employees or our customers. We ensure that we do not let prejudices get in the way we conduct our businesses; by training our employees in human relations, we make them aware of their own biases so that they do not conflict with our core values. 
  
 **Board**:
 
-Sataya Nadella- CEO , Microsoft
-Bio: Satya Nadella is the CEO of Microsoft. He is responsible for Microsoft’s transition to cloud computing and developing one of the world’s largest cloud infrastructures, and he also changed how Microsoft operates by emphasizing empathy, cooperation, and continuous learning and growth.
+Sataya Nadella - CEO , Microsoft
+Satya Nadella is the CEO of Microsoft. He is responsible for Microsoft’s transition to cloud computing and developing one of the world’s largest cloud infrastructures, and he also changed how Microsoft operates by emphasizing empathy, cooperation, and continuous learning and growth.
 
+Michee Smith - Security & Privacy, Product Manager at Google 
+Michee Smith is the product manager in security and privacy for google. Who specializes in data deletion & retention, transparency reporting and tools to support data stewardship. We choose Michee Smith because she is capable of ensuring the safety of our customer’s security & privacy. We also choose her because she specializes in data deletion, retention, and transparency reporting because we want to be as transparent with our customers as we can.
 
-
-Michee Smith, Security & Privacy, Product Manager at Google 
-Michee Smith Bio: Michee Smith is the product manager in security and privacy for google. Who specializes in data deletion & retention, transparency reporting and tools to support data stewardship. We choose Michee Smith because she is capable of ensuring the safety of our customer’s security & privacy. We also choose her because she specializes in data deletion, retention, and transparency reporting because we want to be as transparent with our customers as we can.
-
-
-
-Tim Cook, CEO, Apple 
+Tim Cook - CEO, Apple 
 Tim Cook is the CEO of Apple and is also part of the board of directors at Apple. Tim became Steve Jobs' successor as CEO in 2011. Before that he was the COO of Apple and he was responsible for worldwide sales and operations and service and support in all markets and countries. 
-We chose Steve because he brings a lot of experience and connections to the right people in the industry. He played a key part in Apple's success as he continued development of strategic reseller and supplier relationships, which included flexibility in response to an increasingly demanding marketplace. We believe Tim can help us grow fast quickly while having the flexibility to do so. 
-
-	
+We chose Steve because he brings a lot of experience and connections to the right people in the industry. He played a key part in Apple's success as he continued development of strategic reseller and supplier relationships, which included flexibility in response to an increasingly demanding marketplace. We believe Tim can help us grow fast quickly while having the flexibility to do so. 	
 
 **Overall input on why we chose these people**: We chose these leaders in the tech industry as well as prevalent leaders from communities which would bring up the subject of diversity. We feel as though female empowerment as well as a strong sense of community is of utmost importance, so we want to shine a light on people from communities that aren’t talked about enough.Tech has been gearing toward empowering women and offering equal opportunities, so we want to be a part of this.
 
