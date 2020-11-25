@@ -1,4 +1,4 @@
-A. **Company name**: myHair - A company specializing in salon database and organizing system 
+A. **Company name**: myHair, Inc. - A company specializing in salon database and organizing system 
 
 B. **Long Term Vision Statement**: 
 1. What are the goals? Be able to create a system that holds onto client information(number, address, payment, product purchases, preferences, color formulas, last haircut/stylist, memory algorithm based on frequency of haircut/color to remind clients it’s time to visit the salon). Aids in booking/pre-booking, and allows for direct contact to the stylist when in need of answers in particular to that specific client(client can comment on their haircut from their last service for stylist to tweak whatever didn’t feel right, or accept the positive review). If wanted, businesses can also set a pre-order date with product companies so product orders are taken into account, and can be automatically ordered based on need. 
