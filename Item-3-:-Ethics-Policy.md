@@ -6,13 +6,11 @@ We want to create an equal employment opportunities for everyone that wants to b
 
 2. **Respecting the privacy of customers:**
 
-We don’t sell our customers information to outside sources to ensure that we keep personal information secure, and we also make sure that we do not use this information against our customers. 
-By following our policies and laws in collecting, accessing, using storing, sharing and disposing of personal data. We will be transparent about our practices
-provide choice to our users regarding their personal privacy settings. 
+We don’t sell our customers information to outside sources to ensure that we keep personal information secure, and we also make sure that we do not use this information against our customers. By following our policies and laws in collecting, accessing, using storing, sharing and disposing of personal data, we provide choices to our users regarding their personal privacy settings. 
 
 3. **Inclusivity:**
 
-No matter how big or how small all customers are included to use our software. Everyone is included. 
+No matter how big or how small, all customers are welcome to use our software. Everyone is included. 
 
 4. **:**
 
