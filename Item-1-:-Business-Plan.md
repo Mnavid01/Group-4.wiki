@@ -25,7 +25,7 @@ D. **Teams:**
 
 ![](https://i.imgur.com/VJO5ngQm.jpg)
 
-3. **Adrian Yao Bio:** Adrian Yao is a recently-transferred student currently studying at CSUEB, majoring in the field of computer science. He is an enthusiastic individual who is determined to help this team succeed through his expertise in databases and programming, and these talents ensure that the company will grow and expand further. 
+3. **Adrian Yao Bio:** Adrian Yao is a recently-transferred student currently studying at CSUEB, majoring in the field of computer science. He is an enthusiastic individual who is determined to help this team succeed through his expertise in databases and programming, which will help the company will grow and expand further. 
 
 ![](https://i.imgur.com/EOidNhYm.jpg?1)
 
