@@ -1,18 +1,18 @@
 **Core Items**:
 
-1. **Equity, equality, and diversity:** 
+1. **Equity, equality, and diversity - Avoiding Unconscious Biases and Discrimination:** 
 
 We want to create an equal employment opportunities for everyone that wants to be on our team by not discriminating against race, color, religion, national origin, sex, physical or mental disability, or age. We also ensure that we do not discriminate against anyone involved in our services, whether these people are our employees or our customers, and that we do not let prejudices get in the way we conduct our businesses. By training our employees in human relations, we make them aware of their own biases so that our customers and employees get to enjoy our products without fears of discrimination.
 
-2. **Respecting the privacy of customers:**
+2. **Respecting the privacy of customers - Reinforce the Safety of Private Information:**
 
-We don’t sell our customers information to outside sources to ensure that we keep personal information secure, and we also make sure that we do not use this information against our customers. By following our policies and laws in collecting, accessing, using storing, sharing and disposing of personal data, we provide choices to our users regarding their personal privacy settings and how much information would they want to disclose. 
+We do not sell our customers information to outside sources to ensure that we keep personal information secure, and we also make sure that we do not use this information against our customers. By following our policies and laws in collecting, accessing, using storing, sharing and disposing of personal data, we provide choices to our users regarding their personal privacy settings and how much information would they want to disclose. 
 
-3. **Inclusivity and fairness:**
+3. **Inclusivity - Be Welcoming of Other People and Be Fair:**
 
 No matter how big or how small, all customers are welcome to use our software. Everyone, regardless of their background and history, is included in our community, which further emphasizes our dedication to diversity and equity. We want to make sure that every customer reaps the same benefits of our products as everyone else and to do so requires treating customers fairly and lovingly to make sure that our company is exclusively about the consumers and what they want.
 
-4. **Honesty and transparency:**
+4. **Honesty and transparency - Be Socially Open and Responsible for the Customers:**
 
 It is our responsibility to be honest and transparent in terms of how we conduct our business to ensure that customer satisfaction and trust are at as high as we can possibly achieve. We will notify our mistakes to the customers to let them know (implicitly) what is going on with our company and avoid engaging in activities that deceptively harm customers in any shape or form simply for profit's sake. These values help improve communication and cooperation between our customers, our executives, and our employees by promoting open discussions and be accepting of other ideas.
 
