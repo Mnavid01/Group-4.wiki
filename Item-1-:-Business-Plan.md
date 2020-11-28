@@ -17,7 +17,7 @@ C. **External opportunities that exist**:
 D. **Teams:** 
 
 ![](https://media-exp1.licdn.com/dms/image/C5603AQGWeHzzyXMUjg/profile-displayphoto-shrink_400_400/0/1587058324138?e=1611792000&v=beta&t=_cphVeEGTTj3E_lh-V0HpHzW1H7kMdkLCwlTSkBzHEA)
-1. **Michael Bio:** Michael Rezaee is a master stylist at Joseph Cozza Salon, and moonlights as a student at CSUEB studying computer science. With an extensive background in the beauty industry, and combining his knowledge of the beauty industries needs, along with his extensive background in UX/UI, Michael brings in ideas to implement into Aries - myHair, bridging the gap between tech and the beauty industry.
+1. **Michael Rezaee:** Michael Rezaee is a master stylist at Joseph Cozza Salon, and moonlights as a student at CSUEB studying computer science. With an extensive background in the beauty industry, and combining his knowledge of the beauty industries needs, along with his extensive background in UX/UI, Michael brings in ideas to implement into Aries - myHair, bridging the gap between tech and the beauty industry.
 
 ![](https://i.imgur.com/WzvCdNZ.jpg?2)
 
@@ -25,11 +25,11 @@ D. **Teams:**
 
 ![](https://i.imgur.com/VJO5ngQm.jpg)
 
-3. **Adrian Yao Bio:** Adrian Yao is a recently-transferred student currently studying at CSUEB, majoring in the field of computer science. He is an enthusiastic individual who is determined to help this team succeed through his expertise in databases and programming, which will help the company grow and expand further. 
+3. **Adrian Yao:** Adrian Yao is a recently-transferred student currently studying at CSUEB, majoring in the field of computer science. He is an enthusiastic individual who is determined to help this team succeed through his expertise in databases and programming, which will help the company grow and expand further. 
 
 ![](https://i.imgur.com/EOidNhYm.jpg?1)
 
-4. **Abraham Martinez Bio:** Abraham Martinez is a Junior currently studying at California State University East Bay. Abraham has 15 years of experience in the IT realm of technology. After going back and forth with his barber struggling to make cash payments and schedule appointments he has decided to focus his attention on bringing an easy to use application for all Barbers and Salons to use to help schedule appointments and take payments via online.
+4. **Abraham Martinez:** Abraham Martinez is a Junior currently studying at California State University East Bay. Abraham has 15 years of experience in the IT realm of technology. After going back and forth with his barber struggling to make cash payments and schedule appointments he has decided to focus his attention on bringing an easy to use application for all Barbers and Salons to use to help schedule appointments and take payments via online.
 
 ![](https://imgur.com/EOidNhY)
 
