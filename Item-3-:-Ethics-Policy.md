@@ -14,7 +14,7 @@ No matter how big or how small, all customers are welcome to use our software. E
 
 4. **Honesty and transparency:**
 
-It is our responsibility to be honest and transparent in terms of how we conduct our business to ensure that customer satisfaction and trust are at as high as we can possibly achieve. We will notify our mistakes to the customers to let them know (implicitly) what is going on with our company and avoid activities that secretly harm customers in any shape or form simply for profit's sake. These values help improve communication and cooperation between our customers, our executives, and our employees by promoting open discussions and be accepting of other ideas.
+It is our responsibility to be honest and transparent in terms of how we conduct our business to ensure that customer satisfaction and trust are at as high as we can possibly achieve. We will notify our mistakes to the customers to let them know (implicitly) what is going on with our company and avoid engaging in activities that deceptively harm customers in any shape or form simply for profit's sake. These values help improve communication and cooperation between our customers, our executives, and our employees by promoting open discussions and be accepting of other ideas.
 
 **Board Members**:
 
