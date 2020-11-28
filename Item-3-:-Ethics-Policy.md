@@ -10,7 +10,7 @@ We do not sell our customers information to outside sources to ensure that we ke
 
 3. **Inclusivity - Be Welcoming of Other People and Be Fair:**
 
-No matter how big or how small, all customers are welcome to use our software. Everyone, regardless of their background and history, is included in our community, which further emphasizes our dedication to diversity and equity. We want to make sure that every customer reaps the same benefits of our products as everyone else and to do so requires treating customers fairly and lovingly to make sure that our company is exclusively about the consumers and what they want.
+No matter how big or how small, all customers are welcome to use our software. Everyone, regardless of their background and history, is included in our community, which further emphasizes our dedication to diversity, inclusivity, and equity. We want to make sure that every customer reaps the same benefits of our products as everyone else and to do so requires treating customers fairly and lovingly to make sure that our company is exclusively about the consumers and what they want and gain customer loyalty.
 
 4. **Honesty and transparency - Be Socially Open and Responsible for the Customers:**
 
