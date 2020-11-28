@@ -14,13 +14,13 @@ No matter how big or how small, all customers are welcome to use our software. E
 
 4. **Honesty and transparency:**
 
-It is our responsibility to be honest and transparent in terms of how we conduct our business to ensure that customer satisfaction and trust are at as high as we can possibly achieve. We will notify our mistakes to the customers to let them know (implicitly) what is going on with our company and avoid activities that secretly harms customers in any shape or form simply for profit's sake. These values help improve communication and cooperation between our customers, our executives, and our employees by promoting open discussions and be accepting of other ideas.
+It is our responsibility to be honest and transparent in terms of how we conduct our business to ensure that customer satisfaction and trust are at as high as we can possibly achieve. We will notify our mistakes to the customers to let them know (implicitly) what is going on with our company and avoid activities that secretly harm customers in any shape or form simply for profit's sake. These values help improve communication and cooperation between our customers, our executives, and our employees by promoting open discussions and be accepting of other ideas.
 
 **Board Members**:
 
 **Sataya Nadella - CEO , Microsoft**
 
-Satya Nadella is the CEO of Microsoft. He is responsible for Microsoft’s transition to cloud computing and developing one of the world’s largest cloud infrastructures, and he also changed how Microsoft operates by emphasizing empathy, cooperation, and continuous learning and growth. His experiences in cloud computing and his emphasis on an employee-first culture will benefit our company because our products revolve about databases and storage and his input can transform our company into a place that can help people develop and grow.
+Satya Nadella is the CEO of Microsoft. He is responsible for Microsoft’s transition to cloud computing and developing one of the world’s largest cloud infrastructures; and he also changed how Microsoft operates by emphasizing empathy, cooperation, and continuous learning and growth. His experiences in cloud computing and his emphasis on an employee-first culture will benefit our company because our products revolve about databases and storage, and his input can transform our company into a place that can help people develop and grow. especially our employees.
 
 **Michee Smith - Security & Privacy, Product Manager at Google**
 
@@ -31,5 +31,5 @@ Michee Smith is the product manager in security and privacy for google. Who spec
 Tim Cook is the CEO of Apple and is also part of the board of directors at Apple. Tim became Steve Jobs' successor as CEO in 2011. Before that he was the COO of Apple and he was responsible for worldwide sales and operations and service and support in all markets and countries. 
 We chose Steve because he brings a lot of experience and connections to the right people in the industry. He played a key part in Apple's success as he continued development of strategic reseller and supplier relationships, which included flexibility in response to an increasingly demanding marketplace. We believe Tim can help us grow fast quickly while having the flexibility to do so. 	
 
-**Overall input on why we chose these people**: We chose these leaders in the tech industry as well as prevalent leaders from communities that best represent diversity and equity. We feel as though female empowerment and a strong sense of community and trust is of utmost importance, so we want to shine a light on people from communities that are not talked about enough. Technology has been gearing toward empowering women and minorities and offering equal opportunities, so we want to be a part of this movement.
+**Overall input on why we chose these people**: We chose these leaders in the tech industry as well as prevalent leaders from communities that best represent diversity and equity while simultaneously providing their talents and other aspects of their work that best fit our company's needs. We feel as though female empowerment and a strong sense of community and trust is of utmost importance, so we want to shine a light on people from communities that are not talked about enough. Technology has been gearing toward empowering women and minorities and offering equal opportunities, so we want to be a part of this movement.
 
