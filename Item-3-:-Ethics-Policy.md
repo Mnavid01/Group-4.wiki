@@ -18,15 +18,15 @@ It is our responsibility to be honest and transparent in terms of how we conduct
 
 **Board Members**:
 
-**Sataya Nadella - CEO , Microsoft**
+1. **Sataya Nadella - CEO , Microsoft**
 
 Satya Nadella is the CEO of Microsoft. He is responsible for Microsoft’s transition to cloud computing and developing one of the world’s largest cloud infrastructures; and he also changed how Microsoft operates by emphasizing empathy, cooperation, and continuous learning and growth. His experiences in cloud computing and his emphasis on an employee-first culture will benefit our company because our products revolve about databases and storage, and his input can transform our company into a place that can help people develop and grow. especially our employees.
 
-**Michee Smith - Security & Privacy, Product Manager at Google**
+2. **Michee Smith - Security & Privacy, Product Manager at Google**
 
 Michee Smith is the product manager in security and privacy for google. Who specializes in data deletion & retention, transparency reporting and tools to support data stewardship. We choose Michee Smith because she is capable of ensuring the safety of our customer’s security & privacy. We also choose her because she specializes in data deletion, retention, and transparency reporting because we want to be as transparent with our customers as we can.
 
-**Tim Cook - CEO, Apple** 
+3. **Tim Cook - CEO, Apple** 
 
 Tim Cook is the CEO of Apple and is also part of the board of directors at Apple. Tim became Steve Jobs' successor as CEO in 2011. Before that he was the COO of Apple and he was responsible for worldwide sales and operations and service and support in all markets and countries. 
 We chose Steve because he brings a lot of experience and connections to the right people in the industry. He played a key part in Apple's success as he continued development of strategic reseller and supplier relationships, which included flexibility in response to an increasingly demanding marketplace. We believe Tim can help us grow fast quickly while having the flexibility to do so. 	
