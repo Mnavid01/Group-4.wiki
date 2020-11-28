@@ -6,7 +6,7 @@ We want to create an equal employment opportunities for everyone that wants to b
 
 2. **Respecting the privacy of customers - Reinforcing the Safety of Private Information and Rules About Privacy:**
 
-We do not sell our customers' information to outside sources to ensure that we keep personal information secure, and we also make sure that we do not use this information against our customers. By following our policies and laws in collecting, accessing, using storing, sharing and disposing of personal data, we provide choices to our users regarding their personal privacy settings and how much information would they want to disclose. 
+We do not sell our customers' information to outside sources to ensure that we keep their personal information secure, and we also make sure that we do not use this information against our customers. By following our policies and laws in collecting, accessing, using storing, sharing and disposing of personal data, we provide choices to our users regarding their personal privacy settings and how much information would they want to disclose. 
 
 3. **Inclusivity - Be Welcoming of Other People and Be Fair/Civil:**
 
