@@ -8,15 +8,15 @@ We want to create an equal employment opportunities for everyone that wants to b
 
 We don’t sell our customers information to outside sources to ensure that we keep personal information secure, and we also make sure that we do not use this information against our customers. By following our policies and laws in collecting, accessing, using storing, sharing and disposing of personal data, we provide choices to our users regarding their personal privacy settings and how much information would they want to disclose. 
 
-3. **Inclusivity:**
+3. **Inclusivity and fairness:**
 
-No matter how big or how small, all customers are welcome to use our software. Everyone, regardless of their background and history, is included in our community, which further emphasizes our dedication to diversity and equity. We want to make sure that every customer reaps the same benefits of our products as everyone else
+No matter how big or how small, all customers are welcome to use our software. Everyone, regardless of their background and history, is included in our community, which further emphasizes our dedication to diversity and equity. We want to make sure that every customer reaps the same benefits of our products as everyone else and to do so requires treating customers fairly and lovingly to make sure that our company is exclusively about the consumers and what they want.
 
-4. **Honesty, fairness, and transparency:**
+4. **Honesty and transparency:**
 
-It is our responsibility to be honest and transparent in terms of how we conduct our business to ensure that customer satisfaction and trust are at as high as we can possibly achieve. To do so, we will notify faults in our products and treat our clients fairly
- 
-**Board**:
+It is our responsibility to be honest and transparent in terms of how we conduct our business to ensure that customer satisfaction and trust are at as high as we can possibly achieve. We will notify our mistakes to the customers to let them know (implicitly) what is going on with our company and avoid activities that secretly harms customers in any shape or form simply for profit's sake. 
+
+**Board Members**:
 
 **Sataya Nadella - CEO , Microsoft**
 
