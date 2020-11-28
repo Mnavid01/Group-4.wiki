@@ -4,7 +4,7 @@
 
 We want to create an equal employment opportunities for everyone that wants to be on our team by not discriminating against race, color, religion, national origin, sex, physical or mental disability, or age. We also ensure that we do not discriminate against anyone involved in our services, whether these people are our employees or our customers, and that we do not let prejudices get in the way we conduct our businesses. By training our employees in human relations, we make them aware of their own biases so that our customers and employees get to enjoy our products without fears of discrimination.
 
-2. **Respecting the privacy of customers - Reinforce the Safety of Private Information:**
+2. **Respecting the privacy of customers - Reinforcing the Safety of Private Information and Rules About Privacy:**
 
 We do not sell our customers information to outside sources to ensure that we keep personal information secure, and we also make sure that we do not use this information against our customers. By following our policies and laws in collecting, accessing, using storing, sharing and disposing of personal data, we provide choices to our users regarding their personal privacy settings and how much information would they want to disclose. 
 
