@@ -28,7 +28,7 @@ Michee Smith is the product manager in security and privacy for Google specializ
 
 3. **Tim Cook - CEO, Apple** 
 
-Tim Cook is the CEO of Apple and is also part of the board of directors at Apple. Cook became Steve Jobs' successor as CEO in 2011. Before being CEO, he was the COO of Apple and he was responsible for worldwide sales and operations and service and support in all markets and countries. We selected Cook because he brings a lot of experience and connections to the right people in the industry. He played a key part in Apple's success as he continued development of strategic reseller and supplier relationships, which included flexibility in response to an increasingly demanding marketplace. We believe Tim can help us grow fast quickly while having the flexibility to do so. 	
+Tim Cook is the CEO of Apple and is also part of the board of directors at Apple. Cook became Steve Jobs' successor as CEO in 2011. Before being CEO, he was the COO of Apple and he was responsible for worldwide sales and operations and service and support in all markets and countries. We selected Cook because he brings a lot of experience and connections to the right people in the industry. He played a key part in Apple's success as he continued development of strategic reseller and supplier relationships, which included flexibility in response to an increasingly demanding marketplace. We believe Tim can help us grow quickly while making our company more flexible. 	
 
 **Why did we choose these people as our board members?**
 
