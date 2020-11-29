@@ -20,7 +20,7 @@ It is our responsibility to be honest and transparent in terms of how we conduct
 
 1. **Sataya Nadella - CEO , Microsoft**
 
-Satya Nadella is the CEO of Microsoft. He is responsible for Microsoft’s transition to cloud computing and developing one of the world’s largest cloud infrastructures; and he also changed how Microsoft operates by emphasizing empathy, cooperation, and continuous learning and growth. His experiences in cloud computing and his emphasis on an employee-first culture will benefit our company because our products revolve about databases and storage, and his input can transform our company into a place that can help people develop and grow. especially our employees.
+Satya Nadella is the CEO of Microsoft. He is responsible for Microsoft’s transition to cloud computing and developing one of the world’s largest cloud infrastructures; and he also changed how Microsoft operates by emphasizing empathy, cooperation, and continuous learning and growth. His experiences in cloud computing and his emphasis on an employee-first culture will benefit our company because our products revolve about databases and storage, and his input can transform our company into a place that can help people develop and grow, especially our employees.
 
 2. **Michee Smith - Security & Privacy, Product Manager at Google**
 
