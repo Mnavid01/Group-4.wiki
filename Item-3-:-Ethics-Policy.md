@@ -32,5 +32,5 @@ Tim Cook is the CEO of Apple and is also part of the board of directors at Apple
 
 **Why did we choose these people as our board members?**
 
-We chose these leaders in the tech industry as well as prevalent leaders from communities that best represent diversity and equity while simultaneously providing their talents and other aspects of their work that best fit our company's needs. We feel as though female empowerment and a strong sense of community is of utmost importance, so we want to bring attention on people from communities that are not talked about enough. In addition to offering equal opportunities, technology has been gearing toward empowering women and minorities, so we want to be a part of this change and contribute to this.
+We chose these leaders in the tech industry as well as prevalent leaders from communities that best represent diversity and equity while simultaneously providing their talents and other aspects of their work that best fit our company's needs. We feel as though female empowerment and a strong sense of community is of utmost importance, so we want to bring attention to people in communities that are not talked about enough. In addition to offering equal opportunities, technology has been gearing toward empowering women and minorities, so we want to be a part of this change and contribute to this.
 
