@@ -24,7 +24,7 @@ Satya Nadella is the CEO of Microsoft. He is responsible for Microsoft’s trans
 
 2. **Michee Smith - Security & Privacy, Product Manager at Google**
 
-Michee Smith is the product manager in security and privacy for google. Who specializes in data deletion & retention, transparency reporting and tools to support data stewardship. We choose Michee Smith because she is capable of ensuring the safety of our customer’s security & privacy. We also choose her because she specializes in data deletion, retention, and transparency reporting because we want to be as transparent with our customers as we can.
+Michee Smith is the product manager in security and privacy for Google specializing in data deletion & retention, transparency reporting and tools to support data stewardship. We choose her because she is capable of ensuring the safety of our customer’s security & privacy and because  we want to take advantage of her talents and knowledge to allow our company to be as transparent with our customers as possible.
 
 3. **Tim Cook - CEO, Apple** 
 
